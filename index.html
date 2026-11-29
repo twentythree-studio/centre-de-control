@@ -207,7 +207,7 @@ document.addEventListener("change",function(e){
 });
 $("prev").onclick=function(){off--;render()};$("next").onclick=function(){off++;render()};$("now").onclick=function(){off=0;render()};
 $("f-ev").date.value=iso(new Date());
-var CFG={url:'https://oiaylfsjhuyqietufllw.supabase.co/rest/v1/',anon:'sb_publishable_OsR4uPZXQ6QS910vZpCviA_wRAigGG-'};
+var CFG={url:'https://oiaylfsjhuyqietufllw.supabase.co',anon:'sb_publishable_OsR4uPZXQ6QS910vZpCviA_wRAigGG-'};
 var WALL=/^#fond=/.test(location.hash),KEY='';
 try{KEY=WALL?location.hash.slice(6):(localStorage.getItem('cdc_k')||'')}catch(e){}
 function rpc(fn,body){
